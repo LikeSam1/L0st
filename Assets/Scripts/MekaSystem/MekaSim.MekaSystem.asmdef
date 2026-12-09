@@ -1,0 +1,17 @@
+{
+  "name": "MekaSim.MekaSystem",
+  "rootNamespace": "MekaSim.MekaSystem",
+  "references": [
+    "MekaSim.Common",
+    "MekaSim.GameState"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}

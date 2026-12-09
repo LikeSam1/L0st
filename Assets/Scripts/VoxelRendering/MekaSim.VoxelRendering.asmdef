@@ -1,0 +1,16 @@
+{
+  "name": "MekaSim.VoxelRendering",
+  "rootNamespace": "MekaSim.VoxelRendering",
+  "references": [
+    "MekaSim.VoxelSystem"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,14 @@
+{
+  "name": "MekaSim.Diagnostics",
+  "rootNamespace": "MekaSim.Diagnostics",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

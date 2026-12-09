@@ -1,0 +1,30 @@
+{
+  "name": "MekaSim.Architecture.Tests",
+  "rootNamespace": "MekaSim.Tests",
+  "references": [
+    "MekaSim.Common",
+    "MekaSim.GameState",
+    "MekaSim.Network.Contracts",
+    "MekaSim.VoxelRendering",
+    "MekaSim.VoxelSystem",
+    "MekaSim.FactorySystem",
+    "MekaSim.MekaSystem",
+    "MekaSim.Diagnostics"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

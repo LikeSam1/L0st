@@ -1,0 +1,17 @@
+{
+  "name": "MekaSim.Network.Contracts",
+  "rootNamespace": "MekaSim.Network",
+  "references": [
+    "MekaSim.Common",
+    "MekaSim.GameState"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}
