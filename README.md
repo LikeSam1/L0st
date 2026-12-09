@@ -47,4 +47,4 @@ Le contrat et les limites du prototype voxel sont decrits dans `Documentation/vo
 
 Le dossier est initialise en depot Git local et Git LFS y est configure (filtres et hook pre-push) pour les formats binaires courants; les scenes, prefabs, materiaux, scripts et metadonnees Unity restent en texte. Aucun commit n'est cree par ce socle.
 
-Les perimetres et les textes officiels des licences sont references dans `LICENSE`. Les assets tiers et le PDF de conception existant ne sont pas relicencies par le projet; verifier leurs droits avant redistribution.
+Les perimetres et les textes officiels des licences sont references dans `LICENSE`. Le document `Documentation/MekaSim-Document-de-conception-V0.2.pdf` a ete redige par le proprietaire du projet avec l'assistance de Claude; aucune licence distincte n'y est declaree. Les assets tiers conservent leurs droits et licences propres.
