@@ -28,6 +28,11 @@ namespace MekaSim.VoxelRendering
 
         private void Update()
         {
+            if (KeyboardLayoutSettingsMenu.IsOpen)
+            {
+                return;
+            }
+
             if (Input.GetKeyDown(KeyCode.F5))
             {
                 SaveWorld();

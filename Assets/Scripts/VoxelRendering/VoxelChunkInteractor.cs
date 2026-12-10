@@ -43,6 +43,11 @@ namespace MekaSim.VoxelRendering
 
         private void Update()
         {
+            if (KeyboardLayoutSettingsMenu.IsOpen)
+            {
+                return;
+            }
+
             if (Input.GetKeyDown(KeyCode.R))
             {
                 _materialColorIndex = (_materialColorIndex + 1) % MaterialColors.Length;
@@ -69,7 +74,9 @@ namespace MekaSim.VoxelRendering
 
         private void OnGUI()
         {
-            GUI.Box(new Rect(16f, 104f, 590f, 58f), "WASD: move | Mouse: look | Space: jump | Left/Right: place/remove\nR: recolor | Shift: fast | F5/F9: save/load | F8: benchmark | Esc: unlock");
+            GUI.Box(
+                new Rect(16f, Screen.height - 74f, 640f, 58f),
+                $"{KeyboardLayoutSettings.CurrentMovementLabel}: move | Mouse: look | Space: jump | Click L/R: edit voxels\nR: recolor | Shift: fast | F5/F9: save/load | F8: benchmark | Esc: pause/settings");
 
             var centerX = Screen.width * 0.5f;
             var centerY = Screen.height * 0.5f;

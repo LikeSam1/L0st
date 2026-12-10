@@ -5,6 +5,7 @@
     "MekaSim.Common",
     "MekaSim.GameState",
     "MekaSim.Network.Contracts",
+    "MekaSim.FactoryDemo",
     "MekaSim.VoxelRendering",
     "MekaSim.VoxelSystem",
     "MekaSim.FactorySystem",

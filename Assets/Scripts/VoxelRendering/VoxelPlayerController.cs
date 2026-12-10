@@ -34,9 +34,9 @@ namespace MekaSim.VoxelRendering
 
         private void Update()
         {
-            if (Input.GetKeyDown(KeyCode.Escape))
+            if (KeyboardLayoutSettingsMenu.IsOpen)
             {
-                SetCursorLocked(false);
+                return;
             }
 
             if (Cursor.lockState != CursorLockMode.Locked)
@@ -53,7 +53,16 @@ namespace MekaSim.VoxelRendering
             _pitch = Mathf.Clamp(_pitch - Input.GetAxisRaw("Mouse Y") * mouseSensitivity, -85f, 85f);
             transform.rotation = Quaternion.Euler(_pitch, _yaw, 0f);
 
-            var input = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical"));
+            KeyboardLayoutSettings.GetMovementKeys(
+                out var leftKey,
+                out var rightKey,
+                out var forwardKey,
+                out var backwardKey);
+            var horizontalInput = (Input.GetKey(rightKey) || Input.GetKey(KeyCode.RightArrow) ? 1f : 0f)
+                - (Input.GetKey(leftKey) || Input.GetKey(KeyCode.LeftArrow) ? 1f : 0f);
+            var verticalInput = (Input.GetKey(forwardKey) || Input.GetKey(KeyCode.UpArrow) ? 1f : 0f)
+                - (Input.GetKey(backwardKey) || Input.GetKey(KeyCode.DownArrow) ? 1f : 0f);
+            var input = new Vector2(horizontalInput, verticalInput);
             if (input.sqrMagnitude > 1f)
             {
                 input.Normalize();

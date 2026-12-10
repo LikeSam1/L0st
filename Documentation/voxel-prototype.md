@@ -28,7 +28,7 @@ chunk.TryGetBlock(3, 4, 5, out var blockId);
 
 Le modele et le codec de snapshot ne referencent pas Unity et n'effectuent pas d'E/S disque. La couche Unity ecrit les snapshots localement sous `Application.persistentDataPath`; F5 sauvegarde et F9 charge. Le fichier contient une signature, une version, le seed, les dimensions, les differences et un checksum FNV-1a 64 bits (non cryptographique). Un fichier invalide ou incompatible est refuse sans appliquer ses edits. Rien n'est envoye sur le reseau.
 
-Le joueur utilise un `CharacterController` contre les colliders de maillage; WASD se deplace, la souris regarde, Espace saute et Shift accelere. Le clic gauche pose un bloc adjacent a la face visee (y compris de l'autre cote d'une frontiere de chunk); le clic droit supprime le bloc vise. R recolore les materiaux locaux et Echap libere le curseur.
+Le joueur utilise un `CharacterController` contre les colliders de maillage; WASD ou ZQSD selon le choix du menu pause deplace le joueur, la souris regarde, Espace saute et Shift accelere. Le clic gauche pose un bloc adjacent a la face visee (y compris de l'autre cote d'une frontiere de chunk); le clic droit supprime le bloc vise. R recolore les materiaux locaux. Echap ouvre les reglages clavier persistants. Dans la zone d'usine guidee, B bascule les modes, 1/2 choisissent convoyeur/machine, T tourne, F pose et X retire l'element vise; une ligne correctement orientee permet de recolter le minerai et de recuperer la piece avec E. La recette et le transport sont simules par `MekaSim.FactorySystem`, independamment du monde voxel.
 
 ## Mesures reproductibles
 
@@ -38,4 +38,4 @@ Le HUD affiche egalement FPS instantanes, temps de frame et memoire allouee. Les
 
 ## Hors perimetre
 
-Pas de streaming ou monde infini, de maillage greedy, registre de blocs, compression, replication reseau, recettes, usine, mekas ou agriculture. L'edition reste locale, sans autorite serveur ni editeur integre; le chisel 16x16x16 n'est pas le modele du monde.
+Pas de streaming ou monde infini, de maillage greedy, registre de blocs, compression ou replication reseau. La construction reste une ligne guidee de quatre convoyeurs et d'une machine; elle n'est pas un systeme generique de construction ni de progression, mekas ou agriculture. L'edition reste locale, sans autorite serveur ni editeur integre; le chisel 16x16x16 n'est pas le modele du monde.

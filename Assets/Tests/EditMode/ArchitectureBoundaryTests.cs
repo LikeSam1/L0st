@@ -4,6 +4,7 @@ using NUnit.Framework;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 using MekaSim.Diagnostics;
+using MekaSim.FactoryDemo;
 using MekaSim.VoxelRendering;
 
 namespace MekaSim.Tests
@@ -49,6 +50,8 @@ namespace MekaSim.Tests
             Assert.That(camera.GetComponent<VoxelPlayerController>(), Is.Not.Null);
             Assert.That(camera.GetComponent<CharacterController>(), Is.Not.Null);
             Assert.That(camera.GetComponent<VoxelChunkInteractor>(), Is.Not.Null);
+            Assert.That(camera.GetComponent<FactoryWorkshopDemo>(), Is.Not.Null);
+            Assert.That(camera.GetComponent<KeyboardLayoutSettingsMenu>(), Is.Not.Null);
             Assert.That(UnityEngine.Object.FindFirstObjectByType<VoxelChunkView>(), Is.Not.Null);
             Assert.That(UnityEngine.Object.FindFirstObjectByType<VoxelWorldView>(), Is.Not.Null);
             Assert.That(UnityEngine.Object.FindFirstObjectByType<Light>(), Is.Not.Null);
